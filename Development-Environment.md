@@ -2,7 +2,7 @@
 
 * JDK 1.8
 * Gradle 2
-* Eclipse 4
+* Eclipse 4 + STS
 * Tomcat 9
 
 # Directory and Files
