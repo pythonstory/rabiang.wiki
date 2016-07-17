@@ -1,6 +1,7 @@
 # Version
 
 | Item | Version |
+|------|---------|
 | JDK | JDK7 or JDK8 |
 | Gradle | 2 |
 | Servlet | 3.1 |
