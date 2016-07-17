@@ -5,7 +5,7 @@
 | JDK | JDK7 or JDK8 |
 | Gradle | 2 |
 | Servlet | 3.1 |
-| JSP | 2.3 |
+| JSP | 2.2 |
 | EL | 3.0 |
 | Jetty | 9 |
 | Tomcat | 8 |
