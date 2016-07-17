@@ -7,8 +7,8 @@
 | Servlet | 3.1 |
 | JSP | 2.3 |
 | EL | 3.0 |
-| Tomcat | 8 |
 | Jetty | 9 |
+| Tomcat | 8 |
 
 ## Tomcat / Jetty Versions
 
